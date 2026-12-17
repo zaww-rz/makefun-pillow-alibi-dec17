@@ -1,4 +1,4 @@
-"""The Pillow's Alibi: One Funny Line (make.fun entry)."""
+"""The Pillow's Alibi: One Funny Line (make.fun entry, final)."""
 
 import os
 
